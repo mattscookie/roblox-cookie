@@ -1,7 +1,7 @@
 # roblox-cookie
 get your own roblox cookie stealer here
 
-# official website:
+# official website: (website down, use discord)
 https://mattscookie.netlify.app/
 
 # discord server:
